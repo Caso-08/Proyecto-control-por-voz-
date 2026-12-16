@@ -1,1 +1,0 @@
-# Proyecto-control-por-voz-
